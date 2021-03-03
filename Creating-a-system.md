@@ -6,7 +6,7 @@ Make a copy of the Template folder in `data/dbx.proxy/functions/system/template`
 
 ## Modifying Files
 
-~/proxy.mcfunction
+/functions/system/systemname/proxy.mcfunction
 
 Line 2
 ```mcfunction
@@ -16,7 +16,7 @@ Line 3
 ```mcfunction
 execute if score @s proxy matches 2.. run function dbx.proxy:system/template/proxies/load
 ```
-~/proxies/load.mcfunction
+/functions/system/systemname/proxies/load.mcfunction
 For this you(&) must edit the paths for every member
 
 Line 8
