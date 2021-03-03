@@ -44,4 +44,4 @@ tag @s[name=UsernameGoesHere] add dbx.p.sysname
 execute as @s[tag=dbx.p.sysname] run function dbx.proxy:system/systemnamehere/proxy
 ```
 
-Next: [Adding Members](https://github.com/DBTDerpbox/MC-Plural-Proxy/wiki/Member-list)
+Next: [Adding Members](Member-list)
