@@ -33,7 +33,7 @@ tellraw @s ["",{"text":"Switched to ","color":"blue"},{"text":"Member Name","col
 execute if score @s proxy matches 2 run function dbx.proxy:system/systemnamehere/proxies/membername/switch
 ```
 ## Prefixes/Suffixes
-**Notice:** All data for this section will be done inside `~/install.mcfunction`
+**Notice:** All data for this section will be done inside `/functions/system/systemname/install.mcfunction`
 
 The prefix/suffix can be set to either just a string or JSON
 
