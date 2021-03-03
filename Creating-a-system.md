@@ -2,7 +2,7 @@ Make a copy of the Template folder in `data/dbx.proxy/functions/system/template`
 
 Warning: Do not use capitalization!
 
-### Please modify the following paths
+## Please modify the following paths
 
 proxy.mcfunction
 ```
