@@ -10,7 +10,7 @@ Create member ID
 team add dbx.p.sysname.id
 ```
 
-Now, set up your& new member in the proxies folder
+Now, set up your(&) new member in the proxies folder
 
 * Create a new folder with the member name as the folder name
 
@@ -37,9 +37,9 @@ execute if score @s proxy matches 2 run function dbx.proxy:system/systemnamehere
 
 The prefix/suffix can be set to either just a string or JSON
 
-For JSON, you& can use [MinecraftJson](https://minecraftjson.com/) to generate some JSON data
+For JSON, you(&) can use [MinecraftJson](https://minecraftjson.com/) to generate some JSON data
 
-A prefix appears before your& username, and a suffix appears after your& username
+A prefix appears before your(&) username, and a suffix appears after your(&) username
 
 String
 ```mcfunction
@@ -58,7 +58,7 @@ team modify dbx.p.sysname.id suffix {"text":" ⛏"}
 ```
 
 ## Colors
-You& may set everything to just one color or you may customize your colors using JSON
+You(&) may set everything to just one color or you may customize your colors using JSON
 
 One color
 ```mcfunction
@@ -77,7 +77,7 @@ Custom (1.16+ only)
 ```mcfunction
 team modify dbx.p.sysname.id prefix {"text":"Member Name","color":"#ADFF86"}
 ```
-Unfortunately, a custom color cannot be used for your& username, you& can either leave it white or use one of the built-in colors
+Unfortunately, a custom color cannot be used for your(&) username, you(&) can either leave it white or use one of the built-in colors
 
 ```mcfunction
 team modify dbx.p.sysname.id color gold
