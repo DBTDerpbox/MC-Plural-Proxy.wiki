@@ -5,6 +5,7 @@ Warning: Do not use capitalization!
 ## Please modify the following files
 
 ~/proxy.mcfunction
+
 Line 2
 ```mcfunction
 execute if score @s proxy matches 1 run function dbx.proxy:system/template/list
