@@ -82,3 +82,4 @@ Unfortunately, a custom color cannot be used for your(&) username, you(&) can ei
 ```mcfunction
 team modify dbx.p.sysname.id color gold
 ```
+Next: [Proxy Menu](https://github.com/DBTDerpbox/MC-Plural-Proxy/wiki/Proxy-Menu)
