@@ -1,4 +1,4 @@
-* Please modify the following paths
+### Please modify the following paths
 
 proxy.mcfunction
 ```
