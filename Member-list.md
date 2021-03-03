@@ -3,7 +3,7 @@ I suggest deleting all the users from the installer and proxies folder and start
 
 Create member ID
 
-~/install.mcfunction
+/functions/system/systemname/install.mcfunction
 * **Notice:** you can only have up to 16 characters in an ID!
 ```mcfunction
 #Member Name
@@ -16,7 +16,7 @@ Now, set up your(&) new member in the proxies folder
 
 * Create `switch.mcfunction` inside that folder
 
-~/proxies/membername/switch.mcfunction
+/functions/system/systemname/proxies/membername/switch.mcfunction
 ```mcfunction
 ##Switch teams
 team join dbx.p.sysname.id
@@ -25,7 +25,7 @@ team join dbx.p.sysname.id
 tellraw @s ["",{"text":"Switched to ","color":"blue"},{"text":"Member Name","color":"aqua"},{"text":" proxy.","color":"blue"}]
 ```
 
-~/proxies/load.mcfunction
+/functions/system/systemname/proxies/load.mcfunction
 
 * Replace `2` with the Member Number
 ```mcfunction
