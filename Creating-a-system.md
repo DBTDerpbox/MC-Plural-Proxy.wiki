@@ -24,8 +24,22 @@ Line 8
 execute if score @s proxy matches 2 run function dbx.proxy:system/systemnamehere/proxies/user1/switch
 ```
 /functions/install.mcfunction
-* Add your& system installer to the bottom of this list
+* Add your& system installer to this list
 ```mcfunction
 #System Name Here
 function dbx.proxy:system/systemnamehere/install
+```
+/functions/loadtags.mcfunction
+
+* Add your& username to this list
+```mcfunction
+#System Name Here
+tag @s[name=UsernameGoesHere] add dbx.p.sysname
+```
+/functions/proxycheck.mcfunction
+
+* Add your& system to this list
+```mcfunction
+#System Name Here
+execute as @s[tag=dbx.p.sysname] run function dbx.proxy:system/systemnamehere/proxy
 ```
