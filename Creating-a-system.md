@@ -1,18 +1,29 @@
-Make a copy of the Template folder in `data/dbx.proxy/functions/system/template` and name it after your system
+Make a copy of the Template folder in `data/dbx.proxy/functions/system/template` and name it after your& system
 
 Warning: Do not use capitalization!
 
-## Please modify the following paths
+## Please modify the following files
 
-proxy.mcfunction
+~/proxy.mcfunction
+Line 2
+```mcfunction
+execute if score @s proxy matches 1 run function dbx.proxy:system/template/list
 ```
-Line 2: dbx.proxy:system/systemnamehere/list
+Line 3
+```mcfunction
+execute if score @s proxy matches 2.. run function dbx.proxy:system/template/proxies/load
 ```
+~/proxies/load.mcfunction
+For this you& must edit the paths for every member
+Line 8
+```mcfunction
+execute if score @s proxy matches 2 run function dbx.proxy:system/systemnamehere/proxies/user1/switch
 ```
-Line 4: dbx.proxy:system/systemnamehere/proxies/load
+/functions/install.mcfunction
+* Add your& system installer to the bottom of this list
+```mcfunction
+#System Name Here
+function dbx.proxy:system/systemnamehere/install
 ```
-proxies/load.mcfunction
-For this you must edit the paths for every member
-```
-Line 8: execute if score @s proxy matches 2 run function dbx.proxy:system/systemnamehere/proxies/user1/switch
-```
+
+come back to this please derpbox
