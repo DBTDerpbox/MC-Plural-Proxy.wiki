@@ -1,6 +1,8 @@
+## Creating system folder
+
 Make a copy of the Template folder in `data/dbx.proxy/functions/system/template` and name it after your& system
 
-Warning: Do not use capitalization!
+**Warning:** Do not use capitalization!
 
 ## Please modify the following files
 
@@ -27,5 +29,3 @@ execute if score @s proxy matches 2 run function dbx.proxy:system/systemnamehere
 #System Name Here
 function dbx.proxy:system/systemnamehere/install
 ```
-
-come back to this please derpbox
