@@ -1,22 +1,28 @@
 ## Adding members
-I suggest deleting all the users from the installer and proxies folder and starting from scratch
+I suggest deleting all the users from the installer, uninstaller and proxies folder and starting from scratch
 
 Create member ID
 
-/functions/system/systemname/install.mcfunction
+_/functions/system/systemname/install.mcfunction_
 * **Notice:** you can only have up to 16 characters in an ID!
 ```mcfunction
 #Member Name
 team add dbx.p.sysname.id
 ```
+Make sure that you also add all of your(&) members to the uninstaller as well!
 
+_/functions/system/systemname/uninstall.mcfunction_
+```mcfunction
+#Member Name
+team remove dbx.p.sysname.id
+```
 Now, set up your(&) new member in the proxies folder
 
 * Create a new folder with the member name as the folder name
 
 * Create `switch.mcfunction` inside that folder
 
-/functions/system/systemname/proxies/membername/switch.mcfunction
+_/functions/system/systemname/proxies/membername/switch.mcfunction_
 ```mcfunction
 ##Switch teams
 team join dbx.p.sysname.id
@@ -25,7 +31,7 @@ team join dbx.p.sysname.id
 tellraw @s ["",{"text":"Switched to ","color":"blue"},{"text":"Member Name","color":"aqua"},{"text":" proxy.","color":"blue"}]
 ```
 
-/functions/system/systemname/proxies/load.mcfunction
+_/functions/system/systemname/proxies/load.mcfunction_
 
 * Replace `2` with the Member Number
 ```mcfunction
